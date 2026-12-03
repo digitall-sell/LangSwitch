@@ -1,10 +1,10 @@
 # LangSwitch
 
-Fix text typed with the wrong keyboard layout — between Persian and English — with one shortcut.
+Fix text typed with the wrong keyboard Language— between Persian and English — with one shortcut.
 
 Type `sghl` with the keyboard on English, press the shortcut, and it becomes `سلام`. Press it again and it goes back.
 
-[توضیح فارسی](#توضیح-فارسی)
+[فارسی](#فارسی)
 
 ## Download
 
@@ -16,15 +16,15 @@ Download the latest installer from **Releases** and run it. It adds a desktop ic
 
 - **No selection needed:** press the shortcut and the whole sentence you just typed is converted.
 - **Selected text:** if you select part of a text first, only that part is converted.
-- **Default shortcut:** the key above Tab (`` ` `` / SC029).
+- **Default shortcut:** the key above Tab ( ` ).
 - **Toggle:** pressing the shortcut again converts the text back.
 
 ## Settings
 
-Right-click or left-click the tray icon, then **Settings**. Or click the desktop icon while LangSwitch is already running — the Settings window opens.
+Click the tray icon, then **Settings**. Or click the desktop icon while LangSwitch is already running — the Settings window opens.
 
 - **Interface:** Start with Windows, Show in System Tray.
-- **Shortcut:** set your own shortcut (Ctrl, Alt, Shift or Win + a key, or a function key / the key above Tab). Shortcuts are shown in full, e.g. `Ctrl + R`.
+- **Shortcut:** set your own shortcut (You can set any key). Selected shortcut is shown in full, e.g. `Ctrl + R`.
 - Settings are saved and kept after restart.
 
 ## Build from source
@@ -37,36 +37,37 @@ Right-click or left-click the tray icon, then **Settings**. Or click the desktop
 
 MIT — see `LICENSE`.
 
-## توضیح فارسی
+## فارسی
 
-متن‌هایی را که با چیدمان اشتباه کیبورد تایپ شده‌اند، با یک شورتکات بین فارسی و انگلیسی اصلاح کنید.
+متن‌هایی رو که با زبان اشتباه کیبورد تایپ شدن، با یک شورتکات بین فارسی و انگلیسی اصلاح کنید.
 
-مثلاً `sghl` را با کیبورد روی انگلیسی تایپ کنید، شورتکات را بزنید و تبدیل به `سلام` می‌شود. دوباره بزنید، برمی‌گردد.
+مثلاً `sghl` رو با کیبورد روی انگلیسی تایپ کردید، شورتکات رو بزنید و تبدیل به `سلام` میشه. دوباره بزنید، برمیگرده.
 
 ### دانلود
 
-آخرین نصب‌کننده را از بخش **Releases** دانلود و اجرا کنید. آیکون دسکتاپ اضافه می‌شود.
+آخرین ورژن رو از بخش **Releases** دانلود و اجرا کنید. آیکون دسکتاپ اضافه میشه.
 
 ### روش کار
 
-- **بدون انتخاب کردن:** شورتکات را بزنید و کل جمله‌ای که تازه تایپ کرده‌اید تبدیل می‌شود.
-- **متن انتخاب‌شده:** اگر اول بخشی از متن را انتخاب کنید، فقط همان بخش تبدیل می‌شود.
-- **شورتکات پیش‌فرض:** کلید بالای Tab (`` ` `` / SC029).
-- **برگرداندن:** زدن دوباره شورتکات، متن را برمی‌گرداند.
+- **بدون انتخاب کردن:** شورتکات رو بزنید و کل جمله‌ای که تازه تایپ کردید تبدیل میشه.
+- **متن انتخاب‌شده:** اگه فقط بخشی از متن رو انتخاب کنید، فقط همون بخش تبدیل میشه.
+- **شورتکات پیش‌فرض:** کلید بالای دکمه تَب / Tab : `
+- **برگرداندن:** زدن دوباره شورتکات، متن رو به حالت اول برمیگردونه.
 
 ### تنظیمات
 
-روی آیکون Tray راست‌کلیک یا چپ‌کلیک کنید و **Settings** را بزنید. یا وقتی LangSwitch در حال اجراست، روی آیکون دسکتاپ کلیک کنید تا پنجره تنظیمات باز شود.
+روی آیکون Tray کلیک کنید و **Settings** رو بزنید.
+یا وقتی LangSwitch در حال اجراست، روی آیکون دسکتاپ کلیک کنید تا پنجره تنظیمات باز بشه.
 
 - **Interface:** اجرا با ویندوز، نمایش در System Tray.
-- **Shortcut:** شورتکات خودتان را تعیین کنید (Ctrl، Alt، Shift یا Win + یک کلید، یا کلیدهای F / کلید بالای Tab). شورتکات‌ها کامل نوشته می‌شوند، مثلاً `Ctrl + R`.
-- تنظیمات ذخیره می‌شوند و بعد از ری‌استارت هم می‌مانند.
+- **Shortcut:** شورتکات خودتون رو تعیین کنید (هر دکمه‌ای رو میتونید انتخاب کنید). شورتکات انتخابی کامل نوشته میشه، مثلاً `Ctrl + R`.
+- تنظیمات ذخیره میشن و بعد از ری‌استارت هم میمونن.
 
 ### ساخت از سورس
 
-1. [AutoHotkey v2](https://www.autohotkey.com/) را نصب کنید.
-2. `LangSwitch.ahk` را باز کنید تا اجرا شود، یا روی آن راست‌کلیک کنید و **Compile Script** را بزنید تا `LangSwitch.exe` ساخته شود.
-3. برای ساخت نصب‌کننده، [Inno Setup 6](https://jrsoftware.org/isinfo.php) را نصب کنید، `LangSwitch.exe` و `LangSwitch.ico` را کنار `LangSwitch.iss` بگذارید و فایل `.iss` را کامپایل کنید.
+1. [AutoHotkey v2](https://www.autohotkey.com/) رو نصب کنید.
+2. `LangSwitch.ahk` رو باز کنید تا اجرا بشه، یا روی اون راست‌کلیک کنید و **Compile Script** رو بزنید تا `LangSwitch.exe` ساخته بشه.
+3. برای ساختن اینستالر، [Inno Setup 6](https://jrsoftware.org/isinfo.php) رو نصب کنید، `LangSwitch.exe` و `LangSwitch.ico` رو کنار `LangSwitch.iss` بذارید و فایل `.iss` رو کامپایل کنید.
 
 ---
 
